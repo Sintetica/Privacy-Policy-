@@ -1,27 +1,6 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Privacy Policy</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 800px;
-      margin: auto;
-      padding: 20px;
-      line-height: 1.6;
-    }
-    h1, h2 {
-      color: #333;
-    }
-    h1 {
-      border-bottom: 2px solid #ccc;
-      padding-bottom: 10px;
-    }
-    p, li {
-      color: #444;
-    }
-  </style>
 </head>
 <body>
   <h1>Privacy Policy</h1>
