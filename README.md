@@ -59,6 +59,6 @@
 
   <h2>10. Contact</h2>
   <p>If you have questions or requests regarding this Privacy Policy, contact us at: 
-  <strong>yourapp.contact@gmail.com</strong></p>
+  <strong>mydiscordapphelp@gmail.com</strong></p>
 </body>
 </html>
